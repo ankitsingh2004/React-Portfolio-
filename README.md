@@ -21,4 +21,4 @@ npm install
 npm run dev
 
 ## Live Demo
-https://your-portfolio-link.vercel.app
+https://ankit-singh-portfolio-opal.vercel.app/
