@@ -1,16 +1,24 @@
-# React + Vite
+# Ankit Singh | React Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, single-page portfolio website built with React and Vite. It
+presents my education, internships, projects and certificates in one place.
 
-Currently, two official plugins are available:
+## Features
+- Sections for About, Skills, Education, Experience, Projects, Certificates and Contact
+- Project filters by category (AI/ML, Full-stack, Frontend, Systems & DSA)
+- Certificate viewer for images and PDFs, with a download option
+- Dark, light and system theme toggle that is saved between visits
+- Typing animation, animated counters, scroll progress bar and scroll-reveal effects
+- Contact form with validation that saves messages to Google Sheets
+- Fully responsive layout for mobile, tablet and desktop
+- All content is kept in one file (`src/data.js`) so it is easy to update
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React, Vite, JavaScript, CSS3, React Icons, Google Apps Script
 
-## React Compiler
+## Run Locally
+npm install
+npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live Demo
+https://your-portfolio-link.vercel.app
