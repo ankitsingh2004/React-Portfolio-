@@ -200,7 +200,7 @@ export const DATA = {
     {
       title: "AWS Cloud Practitioner Essentials",
       org: "AWS Training & Certification · Nov 2026",
-      file: "cloud_computing_practitioner.pdf",
+      file: "cloud computing practitioner.pdf",
     },
     {
       title: "AI/ML Internship Certificate",
