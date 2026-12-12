@@ -13,7 +13,7 @@ presents my education, internships, projects and certificates in one place.
 - Fully responsive layout for mobile, tablet and desktop
 - All content is kept in one file (`src/data.js`) so it is easy to update
 
-## Tech Stack
+## Tech Stack 
 React, Vite, JavaScript, CSS3, React Icons, Google Apps Script
 
 ## Run Locally
